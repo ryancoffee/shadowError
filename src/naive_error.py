@@ -20,7 +20,7 @@ def main():
         y0 = rng.normal(1<<6,1<<3)
         inds = np.where( ((XX-x0)**2 + (YY-y0)**2) < Rsqr)
         ZZ = np.zeros(XX.shape)
-        ZZ[inds] = 1<<3
+        ZZ[inds] = 1<<4
         xc = np.sum(XX[inds]*ZZ[inds])/np.sum(ZZ[inds])
         yc = np.sum(YY[inds]*ZZ[inds])/np.sum(ZZ[inds])
         dx += [xc-x0]
